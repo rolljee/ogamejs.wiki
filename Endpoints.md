@@ -1,7 +1,7 @@
 # Routes endpoints
 
-API -> `https://<universe number>--fr.ogame.gameforge.com/api/<route>.xml`  
-XSD -> `https://<universe number>--fr.ogame.gameforge.com/api/xsd/<route>.xsd`
+API -> `https://<universe number>-<lang>.ogame.gameforge.com/api/<route>.xml`  
+XSD -> `https://<universe number>-<lang>.ogame.gameforge.com/api/xsd/<route>.xsd`
 
 ### Server data
 
